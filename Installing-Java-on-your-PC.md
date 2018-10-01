@@ -1,4 +1,5 @@
 Installation of Java on your PC.
+
 Step 1.
 1. Goto Java SE download [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. Under "Java Platform, Standard Edition" ⇒ "Java SE 10.0.{x}", where {x} denotes a fast running update number ⇒ Click the JDK's "Download" button.
