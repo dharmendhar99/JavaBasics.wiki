@@ -51,3 +51,19 @@ Java HotSpot(TM) 64-Bit Server VM 18.3 (build 10.0.1+10, mixed mode)
 prompt> javac -version
 javac 10.0.{x}
 
+Step 5:
+Many Java applications (such as Tomcat) require the environment variable JAVA_HOME to be set to the JDK installed directory.
+
+To set the JAVA_HOME environment variable:
+
+First, find your JDK installed directory. For JDK 10, the default is "c:\Program Files\Java\jdk-10.0.xx", where xx is the upgrade number. Use your "File Explorer" to view this directory and take note of your JDK installed directory.
+Check if JAVA_HOME is already set. Start a CMD and issue:
+SET JAVA_HOME
+If you get a message "Environment variable JAVA_HOME not defined", proceed to the next step. 
+If you get "JAVA_HOME=C:\Program Files\Java\jdk-10.0.{x}", verify that it is set correctly to your JDK directory. If not, proceed to the next step.
+To set the environment variable JAVA_HOME in Windows 10/8/7: Launch "Control Panel" ⇒ (Optional) System and Security ⇒ System ⇒ Advanced system settings ⇒ Switch to "Advanced" tab ⇒ Environment Variables ⇒ System Variables (the bottom pane) ⇒ "New" (or look for "JAVA_HOME" and "Edit" if it is already set) ⇒ In "Variable Name", enter "JAVA_HOME" ⇒ In "Variable Value", enter your JDK installed directory you noted in Step 1. (In the latest Windows 10: you can push the "Browse Directory..." button and select the JDK installed directory to avoid typo error.)
+To verify, RE-START a CMD (restart needed to refresh the environment) and issue:
+SET JAVA_HOME
+JAVA_HOME=c:\Program Files\Java\jdk-10.0.{x}   <== Verify that this is YOUR JDK installed directory
+Notes: Windows' environment variables (such as JAVA_HOME, PATH) are NOT case-sensitive.
+
